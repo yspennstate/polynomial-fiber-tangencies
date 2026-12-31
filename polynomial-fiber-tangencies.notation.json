@@ -1,0 +1,403 @@
+{
+  "labels": {
+    "def:areaform": [
+      "1",
+      "2",
+      "section*.8"
+    ],
+    "def:charts": [
+      "4.1",
+      "8",
+      "section*.28"
+    ],
+    "def:construction": [
+      "1.3",
+      "2",
+      "section*.6"
+    ],
+    "def:critical": [
+      "1.2",
+      "2",
+      "section*.5"
+    ],
+    "def:curve": [
+      "3",
+      "6",
+      "section*.23"
+    ],
+    "def:derivative": [
+      "1.4",
+      "3",
+      "section*.11"
+    ],
+    "def:disks": [
+      "1.1",
+      "2",
+      "section*.2"
+    ],
+    "def:excess": [
+      "5.4",
+      "10",
+      "section*.34"
+    ],
+    "def:factors": [
+      "3.3",
+      "5",
+      "section*.22"
+    ],
+    "def:forbidden": [
+      "3.2",
+      "5",
+      "section*.21"
+    ],
+    "def:fullweight": [
+      "1.4",
+      "3",
+      "section*.12"
+    ],
+    "def:grid": [
+      "1.3",
+      "2",
+      "section*.7"
+    ],
+    "def:growth": [
+      "4",
+      "8",
+      "section*.30"
+    ],
+    "def:initial": [
+      "2.2",
+      "4",
+      "section*.18"
+    ],
+    "def:integral": [
+      "1.4",
+      "3",
+      "section*.13"
+    ],
+    "def:interpolant": [
+      "2.2",
+      "4",
+      "section*.16"
+    ],
+    "def:inverse": [
+      "1.4",
+      "3",
+      "section*.10"
+    ],
+    "def:jet": [
+      "2.2",
+      "4",
+      "section*.17"
+    ],
+    "def:nbound": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "def:nodes": [
+      "2.1",
+      "3",
+      "section*.15"
+    ],
+    "def:othernode": [
+      "3",
+      "6",
+      "section*.25"
+    ],
+    "def:pair": [
+      "3",
+      "7",
+      "section*.27"
+    ],
+    "def:pencil": [
+      "3.1",
+      "5",
+      "section*.20"
+    ],
+    "def:poslog": [
+      "1.1",
+      "2",
+      "section*.3"
+    ],
+    "def:product": [
+      "1.2",
+      "2",
+      "section*.4"
+    ],
+    "def:quotient": [
+      "3",
+      "6",
+      "section*.24"
+    ],
+    "def:remainder": [
+      "4.1",
+      "8",
+      "section*.29"
+    ],
+    "def:scale": [
+      "5.3",
+      "10",
+      "section*.33"
+    ],
+    "def:slopes": [
+      "4",
+      "9",
+      "section*.31"
+    ],
+    "def:spacing": [
+      "2",
+      "4",
+      "section*.19"
+    ],
+    "def:square": [
+      "4",
+      "9",
+      "section*.32"
+    ],
+    "def:sums": [
+      "3",
+      "6",
+      "section*.26"
+    ],
+    "def:threshold": [
+      "1.5",
+      "3",
+      "section*.14"
+    ],
+    "def:weight": [
+      "1.4",
+      "3",
+      "section*.9"
+    ],
+    "sec:area": [
+      "4",
+      "8",
+      "section.4"
+    ],
+    "sec:choice": [
+      "3",
+      "5",
+      "section.3"
+    ],
+    "sec:examples": [
+      "5",
+      "10",
+      "section.5"
+    ],
+    "sec:interpolation": [
+      "2",
+      "3",
+      "section.2"
+    ],
+    "sec:introduction": [
+      "1",
+      "1",
+      "section.1"
+    ]
+  },
+  "pdf": "e200fcae0657afe58c47fe37013f42d5e414e8484800b67d9944e81e283b045b",
+  "review": {
+    "items": {
+      "66:Z_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 7
+      },
+      "70:E_p'": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 42
+      },
+      "70:F_3": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 31
+      },
+      "70:J_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 5
+      },
+      "70:J_2": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 5
+      },
+      "70:J_3": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 5
+      },
+      "70:J_i'": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 5
+      },
+      "70:J_i''": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 5
+      },
+      "70:O": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:O_k": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 13
+      },
+      "70:P": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:V_3": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 31
+      },
+      "70:Z_2": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 7
+      },
+      "70:Z_3": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 7
+      },
+      "70:\\epsilon^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 16
+      },
+      "70:\\epsilon^{-2}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 16
+      },
+      "70:\\lambda": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 32
+      },
+      "70:\\lambda_3": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 32
+      },
+      "70:\\mathbbC": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:\\mathbbC^4": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:\\mathbbQ": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:\\mathbf": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:\\pi": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:c": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:d^{-2}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 41
+      },
+      "70:e": {
+        "reason": "Standard set, operator or typographic macro (real line, lattice, indicator, Landau symbol)",
+        "row": 0
+      },
+      "70:e^{-2k}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:e^{-C_2k}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:e^{-L/2}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:e^{-L}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 16
+      },
+      "70:e^{Ak}": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:i": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:k^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 12
+      },
+      "70:n^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 1
+      },
+      "70:p'": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 10
+      },
+      "70:t^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:t^3": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:target-row-17@def:inverse": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 17
+      },
+      "70:target-row-2@def:disks": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 2
+      },
+      "70:target-row-32@def:pencil": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 32
+      },
+      "70:target-row-9@def:product": {
+        "reason": "The symbol is the one listed in this row",
+        "row": 9
+      },
+      "70:v^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:v_1": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 44
+      },
+      "70:v_2": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 44
+      },
+      "70:v_3": {
+        "reason": "Listed in this row, written with another index letter or an index value",
+        "row": 44
+      },
+      "70:z": {
+        "reason": "A bound variable or second value used locally, introduced in the same sentence",
+        "row": 0
+      },
+      "70:z^2": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:z^3": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      },
+      "70:z^m": {
+        "reason": "A power, exponential, derivative or tilt factor of listed quantities; nothing new",
+        "row": 0
+      }
+    },
+    "source": "5fbc91b601d871bf92b0a1092bd64d6dafca5ecbb9644b97e5508b8c80b99809"
+  },
+  "source": "5fbc91b601d871bf92b0a1092bd64d6dafca5ecbb9644b97e5508b8c80b99809",
+  "version": "1.0"
+}

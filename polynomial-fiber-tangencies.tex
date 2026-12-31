@@ -1,0 +1,919 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,array,longtable,booktabs,graphicx}
+\usepackage[hidelinks,pdflinkmargin=0pt]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title[Regular tangencies on a connected product]{Quadratically many ordinary tangencies on a connected polynomial fiber product}
+
+\author{Yitzchak Shmalo}
+\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}
+\date{December 2026}
+\begin{document}
+\begin{abstract}
+Let three polynomial maps have a common value \(t\), and write
+\(Z_1,Z_2,Z_3\) for their inverse coordinates. We construct rational
+polynomials of degrees comparable to \(k\) for which the complex affine
+fiber product is smooth and connected and the function
+\(3t-Z_1-Z_2-Z_3\) has exactly \(k^2+1\) multiple zeros. All are real
+ordinary double zeros above the regular value zero. The maps have
+derivative within \(1/8\) of one on the unit disk, a prescribed second
+derivative at zero and logarithmic norms \(O_B(k)\) on every fixed
+disk of radius \(B\). We give a lower bound for a weighted area
+integral on the bounded part of the product, uniform for target radii
+\(e^{-L}\) with \(L\) at least a constant times \(k\). For fixed maps
+we compute the leading coefficient of the integral with its derivative
+weight alone.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:introduction}
+
+Consider three polynomial equations
+\[
+                 J_i(Z_i)=t,\qquad 1\leq i\leq3.
+\]
+At a common regular value the inverse coordinates are locally
+holomorphic functions of \(t\). We ask how many points above one
+value can satisfy both
+\[
+ Z_1+Z_2+Z_3=3t,\qquad Z_1'+Z_2'+Z_3'=3.
+\]
+\phantomsection\label{def:nbound}%
+If the degrees are at most \(n\), the first equation alone allows at
+most \(n^2\) points above a given value. Indeed any two coordinates
+determine the third. We show that quadratic order is attained even
+when the product is smooth and connected and the maps satisfy common
+local normalization and growth conditions.
+
+The zero counting problem for combinations of inverse branches has
+several forms. For simple zero-cycles of one polynomial, Gavrilov and
+Movasati \cite[Theorem 1]{GM} give bounds by intersecting plane
+curves. Bravo, Marde\v{s}i\'c, Novikov and Pontigo-Herrera
+\cite[Theorem A]{BMNP} determine optimal counts for the tangential
+problem on zero-cycles. Here the three inverse coordinates come from
+separately chosen polynomials. Our count concerns the orders of
+contact with a fixed hyperplane above a single level.
+
+The construction uses two arithmetic progressions of positive roots
+and a progression of negative roots containing the negatives of
+their pairwise sums. We prescribe the first two derivatives at
+these roots. The interpolation must cost at most exponentially much
+in \(k\), since we also seek a uniform estimate on small inverse
+charts. Related approximation problems with interpolation conditions
+are studied by Kopotun, Leviatan and Shevchuk \cite{KLS} on a real
+interval and by Andrievskii, Pritsker and Varga \cite{APV} on complex
+continua. We give the elementary estimate needed for the separated
+sets used here.
+
+For connectedness we use the independent monodromy actions of
+polynomial maps with disjoint finite critical-value sets. The
+two-factor argument appears in Pakovich
+\cite[Proposition 3.1(1)]{Pak}. See also Bary-Soroker and Schlank
+\cite[Lemma 7.1]{BS} for a criterion using Galois closures.
+A further choice of the last interpolation parameter excludes
+all unintended multiple zeros.
+
+\begin{definition}\phantomsection\label{def:disks}
+For \(B>0\), write \(D_B=\{z\in\mathbb C:|z|<B\}\) and
+\(\|f\|_B=\sup_{\overline D_B}|f|\). \phantomsection\label{def:poslog}Put
+\(\log^+x=\max(0,\log x)\) for \(x>0\), with
+\(\log^+0=0\).
+\end{definition}
+
+\begin{definition}\phantomsection\label{def:product}
+For nonconstant polynomials \(J_i\) of degrees \(n_i\), let
+\[
+\begin{aligned}
+ X&=\{(t,Z_1,Z_2,Z_3)\in\mathbb C^4:
+                    J_i(Z_i)=t,\ 1\leq i\leq3\},\\
+ X_B&=\{(t,Z_1,Z_2,Z_3)\in X:
+                 \max(|t|,|Z_1|,|Z_2|,|Z_3|)\leq B\},\\
+ p&=3t-Z_1-Z_2-Z_3.
+\end{aligned}
+\]
+\phantomsection\label{def:critical}%
+Write \(E_i=\{J_i(z):J_i'(z)=0\}\) and
+\(E=E_1\cup E_2\cup E_3\). A regular level is a value
+\(t\notin E\). At a smooth point \(P\) a zero of order two of
+\(p\) is called an ordinary tangency. Its order is computed in
+a local holomorphic coordinate on \(X\).
+\end{definition}
+
+\begin{theorem}\label{thm:construction}
+\phantomsection\label{def:construction}%
+For every sufficiently large integer \(k\) there exist
+\(J_1,J_2,J_3\in\mathbb Q[z]\) with
+\[
+\begin{gathered}
+ k+1\leq n_i\leq38k,\qquad
+ J_i(0)=0,\quad J_i'(0)=1,\quad J_i''(0)=1/16,\\
+ \|J_i'-1\|_1\leq1/8,\qquad
+ \log^+\|J_i\|_B=O_B(k)
+\end{gathered}
+\]
+for every fixed \(B>0\). The sets \(E_i\) are pairwise disjoint
+and \(0\notin E\). The complex affine curve \(X\) is smooth and
+connected.
+
+\phantomsection\label{def:grid}%
+The multiple zeros of \(p\) on \(X\) are precisely the origin and
+the \(k^2\) points with \(t=0\) and
+\begin{equation}\label{eq:grid}
+ (Z_1,Z_2,Z_3)=
+ \left(10+\frac ak,10+\frac bk,-20-\frac{a+b}{k}\right),
+\end{equation}
+where \(0\leq a,b<k\) are integers. All these zeros have order
+two. There are no further zeros of \(p\) above \(t=0\).
+\end{theorem}
+
+\phantomsection\label{def:areaform}%
+The next statement concerns an integral over \(X_{32}\). We use
+ordinary planar area \(dA\). In a holomorphic coordinate \(w\) on
+the curve, the pullback of area by \(p\) is
+\[
+                   |dp|^2=|dp/dw|^2\,dA(w).
+\]
+
+\begin{definition}\phantomsection\label{def:weight}
+For \(L>0\) put \(\epsilon=e^{-L}\). \phantomsection\label{def:inverse}At regular levels put
+\(u_i=dZ_i/dt\) and \(U=\prod_{i=1}^3\sqrt{1+|u_i|^2}\).
+\phantomsection\label{def:derivative}%
+For a fixed \(C\geq6\) define
+\[
+ D_L=\min\left\{L,\log\frac{CU}{|dp/dt|}\right\},
+\]
+with value \(L\) when \(dp/dt=0\). \phantomsection\label{def:fullweight}For measurable functions
+\(0<r_i\leq1\) put
+\[
+ W_3=D_L+\sum_{i=1}^3\min\{L,\log(1/r_i)\}.
+\]
+The values on the finitely many fibers over \(E\) may be assigned
+arbitrarily for purposes of integration. \phantomsection\label{def:integral}Write
+\[
+ I_L(W)=\epsilon^{-2}
+   \int_{X_{32}}\mathbf1_{\{|p|\leq\epsilon\}}W\,|dp|^2.
+\]
+\end{definition}
+
+Both weights are nonnegative. Indeed \(U\geq1\), \(U\geq |u_i|\)
+and hence
+\begin{equation}\label{eq:nonnegative}
+       |dp/dt|=|3-u_1-u_2-u_3|\leq6U.
+\end{equation}
+
+\begin{theorem}\label{thm:area}
+\phantomsection\label{def:threshold}%
+The polynomials of Theorem~\ref{thm:construction} can be chosen so
+that for an absolute constant \(C_1>0\), whenever \(L\geq C_1k\),
+\begin{equation}\label{eq:area}
+       I_L(W_3)\geq I_L(D_L)\geq\pi(k^2+1)L.
+\end{equation}
+For these polynomials, with \(k\) and \(C\) fixed,
+\begin{equation}\label{eq:limit}
+       \lim_{L\to\infty}\frac{I_L(D_L)}{\pi L}=k^2+1.
+\end{equation}
+\end{theorem}
+
+The lower bound is uniform in the stated degree range along the
+constructed family. The limit in \eqref{eq:limit} is a fixed-map
+assertion. The functions \(r_i\) need no further properties for
+the lower bound. We make no corresponding limit assertion for
+arbitrary \(r_i\).
+
+\section{Interpolation on the external grids}\label{sec:interpolation}
+
+\begin{definition}\phantomsection\label{def:nodes}
+Put
+\[
+\begin{aligned}
+ A&=\{10+j/k:0\leq j<k\},\\
+ T&=\{-20-j/k:0\leq j\leq2k-2\},\\
+ S_1&=S_2=A,\qquad S_3=T,\qquad P_i=S_i\cup\{0\}.
+\end{aligned}
+\]
+The indices in the first two lines are integers. The sets \(P_i\)
+are the prescribed root sets.
+\end{definition}
+
+Every external node has absolute value between \(10\) and \(22\).
+The spacing within each set is \(1/k\). The triples in
+\(A\times A\times T\) with zero sum are exactly
+\eqref{eq:grid}. In \(P_1\times P_2\times P_3\) the only additional
+zero-sum triple is \((0,0,0)\). In fact a single positive node,
+being less than \(11\), cannot cancel a negative node of absolute
+value at least \(20\).
+
+\begin{definition}\phantomsection\label{def:interpolant}
+Let \(S\) be one of the sets \(S_i\), let \(s=|S|\), and put
+\[
+ J_*(z)=z+z^2/32,\qquad m=32k,\qquad
+ H_b(z)=\prod_{\substack{d\in S\\d\ne b}}
+              \left(\frac{z-d}{b-d}\right)^3.
+\]
+\phantomsection\label{def:jet}%
+For \(b\in S\) let \(Q_b(v)\) be the Taylor polynomial of degree
+at most two at zero of
+\[
+        \frac{v+v^2-J_*(b+v)}
+                    {(1+v/b)^mH_b(b+v)}.
+\]
+\phantomsection\label{def:initial}%
+Define
+\begin{equation}\label{eq:interpolant}
+ J^{(0)}(z)=J_*(z)+
+       \sum_{b\in S}(z/b)^mH_b(z)Q_b(z-b).
+\end{equation}
+\end{definition}
+
+\begin{lemma}\label{lem:interpolation}
+The polynomial \eqref{eq:interpolant} has rational coefficients
+and degree at most \(32k+3s-1\). It satisfies
+\[
+\begin{aligned}
+ J^{(0)}(z)&=J_*(z)+O(z^3) &&(z\to0),\\
+ J^{(0)}(b+v)&=v+v^2+O(v^3) &&(b\in S).
+\end{aligned}
+\]
+For all sufficiently large \(k\),
+\begin{equation}\label{eq:suppression}
+ \|J^{(0)}-J_*\|_2\leq e^{-2k},
+ \qquad \log^+\|J^{(0)}\|_B=O_B(k).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Every summand of the correction is divisible by \(z^m\).
+At \(b\) all the other summands vanish through order two.
+The definition of \(Q_b\) gives the stated expansion of the
+remaining summand after adding \(J_*\). The rationality and
+degree bound follow directly.
+
+\phantomsection\label{def:spacing}%
+Index the nodes in increasing order starting from zero. At the
+node with index \(j\), put \(q=s-1\). Then
+\[
+             \prod_{d\ne b}|b-d|=k^{-q}j!(q-j)!.
+\]
+Since \(j!(q-j)!\geq q!/2^q\), \(q!\geq(q/e)^q\) and
+\(q\geq k/2\) for \(k\geq2\), this product is at least
+\((4e)^{-q}\). It follows that
+\begin{equation}\label{eq:H}
+             \|H_b\|_B\leq[4e(B+22)]^{3q}.
+\end{equation}
+
+For \(|v|\leq1/(10k^2)\) every factor
+\(1+v/(b-d)\) differs from one by at most \(1/(10k)\).
+Consequently
+\[
+ |H_b(b+v)|^{-1}\leq(1-1/(10k))^{-6k}.
+\]
+Also
+\[
+ |1+v/b|^{-m}\leq(1-1/(100k^2))^{-32k}.
+\]
+Both bounds are absolute. The numerator in the definition of
+\(Q_b\) is bounded on this disk. Cauchy's inequality bounds its
+three resulting Taylor coefficients, after division, by
+\(O(k^4)\), uniformly in the node.
+
+On \(\overline D_2\) the factor \((z/b)^m\) has modulus at most
+\(5^{-32k}\). By \eqref{eq:H} the norm of the correction in
+\eqref{eq:interpolant} is bounded by
+\[
+       O(k^5)\exp\{k(6\log(96e)-32\log5)\}.
+\]
+The coefficient of \(k\) in the exponent is less than \(-2\).
+This proves the first inequality in \eqref{eq:suppression}
+for sufficiently large \(k\). On \(\overline D_B\) the same
+calculation with the bound \((B/10)^m\) proves the second.
+\end{proof}
+
+\section{The choice of the polynomials}\label{sec:choice}
+
+\begin{definition}\phantomsection\label{def:pencil}
+For each \(i\) let \(F_i\) be \eqref{eq:interpolant} constructed
+with \(S=S_i\). Define
+\[
+ V_i(z)=z^3\prod_{b\in S_i}(z-b)^3,\qquad
+ J_{i,\lambda}(z)=F_i(z)+\lambda V_i(z).
+\]
+The chosen polynomial will be \(J_i=J_{i,\lambda_i}\).
+\end{definition}
+
+\begin{lemma}\label{lem:avoidance}
+\phantomsection\label{def:forbidden}%
+For each \(i\) and each finite set \(M\subset\mathbb C\), all
+but finitely many parameters \(\lambda\) give a polynomial
+\(J_{i,\lambda}\) with no critical value in \(M\).
+\end{lemma}
+
+\begin{proof}
+At a zero of \(V_i\) the derivative of \(J_{i,\lambda}\) is one.
+Elsewhere, if \(J_{i,\lambda}(z)=v\) and
+\(J_{i,\lambda}'(z)=0\), then \(z\) is a critical point of
+\[
+                     \frac{v-F_i(z)}{V_i(z)}
+\]
+and \(\lambda\) is its value there. This rational function is
+nonconstant, since an identity \(F_i=v-cV_i\) would give
+\(F_i'(0)=0\). It has only finitely many critical points.
+Take the union of the exceptional sets for \(v\in M\).
+\end{proof}
+
+We record the connectedness argument for two or three factors.
+
+\begin{lemma}\label{lem:connected}
+\phantomsection\label{def:factors}%
+Let \(l=2\) or \(3\). Suppose that \(l\) nonconstant complex
+polynomials have pairwise disjoint finite critical-value sets.
+Their common-level affine product is a smooth connected complex
+curve.
+\end{lemma}
+
+\begin{proof}
+The equations are \(J_i(Z_i)-t=0\). At most one of the spatial
+derivatives can vanish at any solution. The Jacobian therefore
+has rank \(l\), proving smoothness.
+
+Remove the union of the finite critical-value sets from the level
+plane. Each individual inverse image is the plane minus finitely
+many points. It is connected, and the monodromy of its covering
+acts transitively on the fiber.
+
+Based meridians about the removed values generate the fundamental
+group of the punctured plane. A meridian about a critical value
+of one polynomial induces the identity on every other fiber,
+since its small circle contracts in the corresponding regular
+level plane. Conjugating by the access path preserves the
+identity. The product monodromy thus contains the individual
+transitive actions acting independently. It is transitive on the
+product fiber.
+
+The product over the punctured plane is connected. Every omitted
+point is approached by points in this product. Indeed locally
+one can use \(t\) as a coordinate if all derivatives are nonzero,
+and the unique critical spatial coordinate otherwise. In either
+case \(t\) is locally nonconstant. Taking the closure proves
+connectedness.
+\end{proof}
+
+\begin{lemma}\label{lem:finite}
+On a smooth connected affine plane curve given by an irreducible
+polynomial, a polynomial function which is not identically zero
+has finitely many zeros. A nonconstant rational function has
+only finitely many critical points where it is regular.
+\end{lemma}
+
+\begin{proof}
+\phantomsection\label{def:curve}%
+Let \(G(x,y)=0\) define the curve. For the first assertion, the
+restriction of a polynomial \(A\) which is not identically zero
+has \(G\nmid A\). If \(G\) depends on both variables, the
+resultant of \(G\) and \(A\) in \(y\) is a nonzero polynomial
+in \(x\), by coprimality over \(\mathbb C(x)\). Every common zero
+projects to one of its finitely many roots. For a fixed \(x\)
+the polynomial \(G(x,y)\) cannot vanish identically in \(y\),
+since then \(G\) would have a vertical line as a component.
+The case in which \(G\) depends on one variable is immediate.
+
+\phantomsection\label{def:quotient}%
+Write the rational function as \(A/B\). Away from the finitely
+many zeros of \(B\), use the tangent vector field
+\[
+                   T=G_y\partial_x-G_x\partial_y.
+\]
+It does not vanish on the curve by smoothness. The critical
+points are among the zeros of
+\[
+                       B\,T(A)-A\,T(B).
+\]
+This polynomial does not vanish identically, since otherwise
+the rational function would be locally constant where defined
+and hence constant on the connected curve by continuation.
+The first assertion finishes the proof.
+\end{proof}
+
+\begin{proposition}\label{prop:parameters}
+One can choose rational parameters \(\lambda_i\), as small in
+absolute value as prescribed, so that zero is regular for every
+\(J_i\), their finite critical-value sets are pairwise disjoint,
+and the only zeros of \(p\) above zero are the prescribed
+zero-sum triples. Every zero of \(p\) above \(t\ne0\) is simple.
+\end{proposition}
+
+\begin{proof}
+Choose the parameters in order. At stage \(i\), apply
+Lemma~\ref{lem:avoidance} with the forbidden values zero and
+all finite critical values of the previously chosen maps.
+
+There is a further finite list to avoid. For each of the other
+two coordinates use the actual zero set of its map if already
+chosen, and its prescribed set \phantomsection\label{def:othernode}\(P_j\) otherwise. \phantomsection\label{def:sums}For each
+sum of two entries of these sets let \(w\) be its negative. If
+\(V_i(w)\ne0\), exclude the parameter
+\[
+                         -F_i(w)/V_i(w).
+\]
+These exclusions ensure that every zero-sum triple of actual
+roots will be prescribed in all coordinates. Otherwise choose
+the largest index \(i\) of an unprescribed entry in such a triple.
+At stage \(i\) the other entries were either already fixed or
+prescribed, so its parameter was excluded.
+
+We impose one more finite exclusion at stage three. After the
+first two choices \phantomsection\label{def:pair}define
+\begin{equation}\label{eq:twofactor}
+ \begin{aligned}
+ Y&=\{(t,x,y):J_1(x)=J_2(y)=t\},\\
+ H&=3t-x-y,\qquad
+ R=\frac{t-F_3(H)}{V_3(H)}.
+ \end{aligned}
+\end{equation}
+By Lemma~\ref{lem:connected}, \(Y\) is smooth and connected.
+Eliminating \(t\) identifies it with the plane curve
+\(J_1(x)-J_2(y)=0\). Its defining polynomial is irreducible
+up to a constant. Indeed smoothness excludes repeated factors
+and intersections of distinct factors, while connectedness
+excludes disjoint components.
+
+To see that \(R\) is nonconstant, use the branches at the
+origin of \(Y\). They satisfy
+\[
+ x=t-t^2/32+O(t^3),\qquad y=t-t^2/32+O(t^3).
+\]
+Consequently \(H=t+t^2/16+O(t^3)\) and
+\[
+             t-F_3(H)=-3t^2/32+O(t^3).
+\]
+The denominator \(V_3(H)\) has order three. Thus \(R\) has a
+pole at this point.
+
+By Lemma~\ref{lem:finite} we may exclude the finitely many
+critical values of \(R\) at points with \(V_3(H)\ne0\).
+All the exclusions made so far are finite, leaving arbitrarily
+small rational choices at each stage.
+
+Consider now \(P\in X\) with \(p(P)=0\) and \(t(P)\ne0\).
+Its image on \(Y\) satisfies \(Z_3=H\) and
+\[
+           J_3(H)-t=V_3(H)(\lambda_3-R)=0.
+\]
+Here \(V_3(H)\ne0\), since every zero of \(V_3\) maps to zero
+under \(J_3\). The chosen value of \(\lambda_3\) therefore makes
+the differential of \(J_3(H)-t\) on \(Y\) nonzero.
+
+If \(dp\) vanished at \(P\), any nonzero tangent vector there
+would satisfy \(dZ_3=dH\). Its projection on \(Y\) would be
+nonzero, since a zero projection would give
+\(dt=dx=dy=dZ_3=0\). Differentiating \(J_3(Z_3)=t\) would then
+give a nonzero tangent vector of \(Y\) annihilated by the
+differential of \(J_3(H)-t\). This contradicts the preceding
+paragraph, as \(Y\) has dimension one.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:construction}]
+Make the choices of Proposition~\ref{prop:parameters} with
+\[
+         |\lambda_i|<1,\qquad
+         |\lambda_i|\|V_i\|_2<e^{-2k}.
+\]
+The perturbation preserves every prescribed Taylor coefficient
+through degree two. Since
+\[
+                  \|V_i\|_B\leq B^3(B+22)^{3|S_i|},
+\]
+Lemma~\ref{lem:interpolation} gives the logarithmic norm bounds.
+The degree upper bound follows from the degrees of \(F_i,V_i\).
+The prescribed roots, including zero, give the lower bound.
+
+Cauchy's inequality on disks of radius one centered in
+\(\overline D_1\) gives
+\[
+ \|J_i'-1\|_1\leq1/16+2e^{-2k}\leq1/8
+\]
+for sufficiently large \(k\). Lemma~\ref{lem:connected} supplies
+smoothness and connectedness.
+
+At every prescribed external root the inverse has expansion
+\[
+                    Z_i(t)=b_i+t-t^2+O_k(t^3).
+\]
+The sum of the nodes at a triple \eqref{eq:grid} is zero.
+Thus \(p(t)=3t^2+O_k(t^3)\) there. At the origin we have
+\(p(t)=3t^2/32+O_k(t^3)\). The level zero is regular, so
+\(t\) is a local coordinate at all these points. Each order
+is exactly two. Proposition~\ref{prop:parameters} excludes
+every other multiple zero and every further zero above zero.
+\end{proof}
+
+\section{Uniform inverse charts and area}\label{sec:area}
+
+\begin{definition}\phantomsection\label{def:charts}
+Let \(d=e^{-C_2k}\), where the absolute constant \(C_2\) will be
+chosen below, and put \(\rho=\sqrt{\epsilon}=e^{-L/2}\).
+\phantomsection\label{def:remainder}%
+At a matched triple write
+\[
+                        p(t)=at^2+E_p(t),
+\]
+where \(a=3\) at the external triples and \(a=3/32\) at the
+origin.
+\end{definition}
+
+\begin{lemma}\label{lem:charts}
+For an absolute \(C_2\) and all sufficiently large \(k\), every
+prescribed root \(b\) of every map has an inverse branch on
+\(|t|\leq d\) satisfying \(|Z_i(t)-b|\leq2d\). The resulting
+matched product charts are pairwise disjoint and contained in
+\(X_{32}\). On \(|t|\leq d/2\) they satisfy
+\begin{equation}\label{eq:remainder}
+ \begin{aligned}
+ |E_p(t)|&\leq12d^{-2}|t|^3,\\
+ |E_p'(t)|&\leq48d^{-2}|t|^2.
+ \end{aligned}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\phantomsection\label{def:growth}%
+The norm bound on \(\overline D_{25}\) and Cauchy's inequality
+give \(\|J_i''\|_{24}\leq e^{Ak}\) for an absolute \(A\) and
+all sufficiently large \(k\). Choose \(C_2>A\) so that
+\(2de^{Ak}\leq1/4\). For \(|v|\leq2d\), the prescribed
+derivative one at \(b\) gives
+\[
+ |J_i'(b+v)-1|\leq1/4,\qquad
+ |J_i(b+v)-v|\leq |v|/4.
+\]
+On \(|v|=2d\) and \(|t|\leq d\) the last error is at most
+\(d/2<|v-t|\). Rouch\'e's theorem gives exactly one root of
+\(J_i(b+v)=t\) in this disk. It is simple. Uniqueness and the
+inverse function theorem give the required branch.
+
+For large \(k\), \(4d<1/k\), so different roots of one map
+give disjoint spatial disks. Different matched triples differ
+in at least one coordinate. The bound on the nodes puts every
+chart in \(X_{32}\).
+
+Cauchy's coefficient estimate applied to \(Z_i-b\) bounds its
+coefficient of order \(n\) by \(2d^{1-n}\). Summing the three
+tails from \(n=3\) on \(|t|\leq d/2\) gives the first estimate
+in \eqref{eq:remainder}. Differentiating the series gives the
+second, using
+\(\sum_{n\geq3}n\,2^{3-n}=8\).
+\end{proof}
+
+\begin{proof}[Proof of \eqref{eq:area}]
+Increase the absolute constant \(C_1\) so that \(L\geq C_1k\)
+implies
+\[
+                5\rho\leq d/2,\qquad
+                240d^{-2}\rho\leq1/32.
+\]
+Such a choice is possible since \(d^{-2}\rho
+=\exp(2C_2k-L/2)\). Lemma~\ref{lem:charts} gives on
+\(|t|\leq5\rho\)
+\begin{equation}\label{eq:smallerror}
+ |E_p(t)|\leq |t|^2/32,\qquad
+ |E_p'(t)|\leq |t|/32.
+\end{equation}
+
+Fix \(|y|\leq\epsilon\). On \(|t|=5\rho\),
+\[
+ |E_p(t)-y|\leq(25/32+1)\epsilon
+                 <25a\epsilon=|at^2|,
+\]
+where the strict inequality holds even for \(a=3/32\).
+Rouch\'e's theorem gives precisely two solutions of \(p(t)=y\)
+in the disk, counted with multiplicity.
+
+Throughout the portion of this disk with \(|p|\leq\epsilon\),
+\eqref{eq:smallerror} gives
+\[
+\begin{aligned}
+ |t|&\leq\sqrt{\epsilon/(a-1/32)},\\
+ |p'(t)|&\leq
+     \frac{2a+1/32}{\sqrt{a-1/32}}\sqrt{\epsilon}
+     \leq4\sqrt{\epsilon}.
+\end{aligned}
+\]
+The last inequality follows by substitution of \(3\) and
+\(3/32\). Since \(U\geq1\) and \(C\geq6\), the derivative
+weight is at least \(L/2\) there.
+
+The holomorphic area formula, counting the two determinations
+over almost every target value, gives a contribution of at least
+\[
+          \epsilon^{-2}(L/2)\,2\pi\epsilon^2=\pi L
+\]
+from each matched chart. These charts are disjoint. By
+\eqref{eq:nonnegative} the contribution elsewhere is nonnegative.
+Summing over the \(k^2+1\) charts proves \eqref{eq:area}.
+\end{proof}
+
+\begin{lemma}\label{lem:simple}
+For fixed maps as in Theorem~\ref{thm:construction} and fixed
+\(C\), the derivative weight is bounded independently of \(L\)
+near every simple zero of \(p\), outside the exceptional fibers.
+\end{lemma}
+
+\begin{proof}
+\phantomsection\label{def:slopes}%
+Put \(v_i=J_i'(Z_i)\). At regular levels, multiplication of
+numerator and denominator by \(\prod_i|v_i|\) gives
+\begin{equation}\label{eq:cancel}
+ \frac{CU}{|dp/dt|}
+ =
+ \frac{C\prod_i\sqrt{1+|v_i|^2}}
+ {|3v_1v_2v_3-v_1v_2-v_1v_3-v_2v_3|}.
+\end{equation}
+If every \(v_i\) is nonzero, simplicity makes the denominator
+nonzero. If one \(v_i\) vanishes, the denominator is the absolute
+value of the product of the other two, which is nonzero by
+critical-value separation. Continuity bounds the ratio in a
+neighborhood of the point.
+\end{proof}
+
+\begin{proof}[Proof of \eqref{eq:limit}]
+For fixed maps, \(p\) is a nonconstant holomorphic function on
+the smooth connected curve \(X\), by its expansion at the
+origin. Its zeros in the compact set \(X_{32}\) are finite.
+Take small disjoint coordinate neighborhoods of these zeros.
+Outside their union in \(X_{32}\), the function \(|p|\) has a
+positive minimum.
+
+A simple zero has an injective \(p\)-chart, and
+Lemma~\ref{lem:simple} bounds its contribution to \(I_L(D_L)\)
+by \(O(1)\), including when the neighborhood meets the boundary
+of \(X_{32}\).
+
+All the double zeros are interior points of \(X_{32}\) over
+regular levels. \phantomsection\label{def:square}Near any one of them choose a coordinate \(w\)
+with \(p=w^2\). It exists by taking a holomorphic square root
+of the nonvanishing factor of the double zero. The coordinate
+change from \(t\) to \(w\) has nonzero derivative, and \(U\)
+is positive and bounded above and below there. Hence
+\[
+            \log\frac{CU}{|dp/dt|}
+                  =\tfrac12\log(1/|p|)+O(1).
+\]
+For \(p=\epsilon z\), with fixed \(0<|z|\leq1\), the ratio
+\(D_L/L\) tends to \(1/2\) on each of the two determinations.
+It lies between zero and one. Changing variables by \(p\) and
+then by \(p=\epsilon z\), dominated convergence gives a limit
+of \(\pi\) for the contribution of this neighborhood to
+\(I_L(D_L)/L\). There are exactly \(k^2+1\) such neighborhoods
+by Theorem~\ref{thm:construction}. This proves
+\eqref{eq:limit}.
+\end{proof}
+
+\section{Examples and scope}\label{sec:examples}
+
+\begin{example}\label{ex:two}
+For \(k=2\) the external sets are
+\[
+              A=\{10,21/2\},\qquad
+              T=\{-20,-41/2,-21\}.
+\]
+The external zero-sum triples are
+\[
+\begin{array}{ccc}
+10&10&-20\\
+10&21/2&-41/2\\
+21/2&10&-41/2\\
+21/2&21/2&-21 .
+\end{array}
+\]
+Each prescribed external inverse has linear coefficient one and
+quadratic coefficient \(-1\), so the coefficient of \(t^2\)
+in \(p\) is \(3\) at all four triples. The two middle triples
+remain distinct despite the common third coordinate. The
+origin gives a fifth prescribed match with coefficient \(3/32\).
+This illustrates the grid and jet calculation independently
+of the large-\(k\) estimates.
+\end{example}
+
+\begin{example}\label{ex:area}
+For the local model \(p=at^2\), \(a>0\), direct integration gives
+\[
+ \int_{|p|\leq\epsilon}|p'(t)|^2\,dA(t)
+   =8\pi a^2\int_0^{\sqrt{\epsilon/a}}r^3\,dr
+   =2\pi\epsilon^2.
+\]
+Thus a constant weight \(L/2\) contributes \(\pi L\) after
+normalization. The value is independent of the positive
+quadratic coefficient.
+\end{example}
+
+\begin{corollary}\label{cor:scale}
+\phantomsection\label{def:scale}%
+For \(h\to\infty\), take \(k=\lfloor\sqrt h\rfloor\) and
+\(L=h/64\). There are maps with the normalizations of
+Theorem~\ref{thm:construction} and
+\(\log^+\|J_i\|_B=O_B(\sqrt h)\) for every fixed \(B\), such that
+\[
+              \liminf_{h\to\infty}
+                   \frac{I_L(W_3)}{h^2}\geq\frac{\pi}{64}.
+\]
+\end{corollary}
+
+\begin{proof}
+The condition \(L\geq C_1k\) holds for all sufficiently large
+\(h\). Apply \eqref{eq:area} and use
+\((\lfloor\sqrt h\rfloor^2+1)/h\to1\).
+\end{proof}
+
+\begin{remark}
+At any one regular level the count of distinct matches is at
+most \(\min_{i<j}n_in_j\), since any two coordinates determine
+the third. Theorem~\ref{thm:construction} attains quadratic order
+under a common degree bound. \phantomsection\label{def:excess}Each ordinary tangency contributes
+one to the sum of the excess orders
+\(\operatorname{ord}_P(p)-1\) over the zeros of \(p\). The
+construction gives a lower bound for this sum. It does not give
+a general quadratic upper bound when higher orders and different
+levels are allowed.
+\end{remark}
+
+\begin{remark}
+Connectedness in Theorem~\ref{thm:construction} concerns the
+whole complex affine curve. The paths realizing the monodromy
+may leave \(X_{32}\). The area estimate uses the entire bounded
+set. It makes no assertion about the component of that set
+containing the origin, about the real locus, or about an
+approximate identity of inverse germs on a prescribed disk.
+\end{remark}
+
+\section{Open problems}\label{sec:open}
+
+\begin{enumerate}
+\item \emph{Total excess order.} Each multiple zero of $p$ on $X$
+contributes its order minus one to the total excess in the first remark of
+Section~\ref{sec:examples}.
+Bézout's theorem bounds the number of zeros of $p$ on $X$, counted
+with multiplicity, by $n_1n_2n_3$, so the total excess is at most
+of order $n^3$. The construction gives order $n^2$. Which exponent
+is correct once higher orders and zeros at different levels are
+allowed?
+
+\item \emph{The constant.} Theorem~\ref{thm:construction} gives
+$k^2+1$ tangencies with degrees at most $38k$, hence a constant
+about $38^{-2}$ in front of $n^2$. The same remark
+shows that no constant above one is possible at a single regular
+level. What is the largest constant for which a smooth connected
+product with this many ordinary tangencies exists?
+
+\item \emph{The component of the origin.} Connectedness in
+Theorem~\ref{thm:construction} concerns the whole complex affine curve,
+and the paths realizing the monodromy may leave $X_{32}$. Can order $n^2$
+ordinary tangencies be found in the connected component of $X_{32}$ that
+contains the origin, or among the real points of $X$?
+
+\item \emph{Small $L$.} Theorem~\ref{thm:area} assumes $L\geq C_1k$,
+so that $\sqrt\epsilon$ is smaller than the radius $e^{-C_2k}$
+of the inverse charts in Lemma~\ref{lem:charts}. What is the order of
+$I_L(D_L)$ for $1\ll L\ll k$, where the disks of radius
+$\sqrt\epsilon$ around the $k^2+1$ tangencies need not be disjoint?
+\end{enumerate}
+
+\section*{Acknowledgments}
+This research forms part of the Math Brain program~\cite{MathBrainPaper,MathBrainRepo}. AI agents, OpenAI Codex and Claude (Anthropic), work on this project, connected to its shared research memory~\cite{MathBrainPaper}. The project uses the Brain framework~\cite{BrainFramework} to connect mathematical arguments, tests and independent reviews. The Math Brain research atlas is available at \url{https://yspennstate.github.io/math-brain/}.
+
+\section*{Code and data availability}
+The proofs are analytic, and Example~\ref{ex:two} is an exact finite calculation. No program is distributed with the paper. The paper is available at \url{https://github.com/yspennstate/polynomial-fiber-tangencies}. The research method is documented in the Math Brain repository at \url{https://github.com/yspennstate/math-brain-public}.
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by Convex Nexus Capital, by the Israel Science Foundation (ISF Grant 4101/25), and by Axia through the BRAG Research Partnership. The project also acknowledges computational resources provided in part by Google Cloud through its education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital. Convex Nexus Capital is included in the funding declaration.
+
+\clearpage
+\section*{\large Declaration of generative AI use}
+OpenAI Codex agents using GPT-6.3 Astra at high reasoning effort reconstructed the arguments from earlier mathematical notes and checked the hypotheses. Independent Codex agents examined the proofs and checked examples. Codex drafted the manuscript and wrote the Python programs for the finite tests. The tests used explicit finite examples and ran with assertions enabled. The numerical evidence is limited to the cases computed. No formal proof assistant was used in these checks. The research program used the Math Brain framework to retain the arguments, numerical evidence and review records. Claude Sonnet 5.5 (Anthropic) revised the end matter of the paper, namely the funding statement, the acknowledgments, the code and data statement and one sentence of the proof of Proposition~\ref{prop:parameters}, and wrote the section of open problems. It did not check the cited theorem numbers or the priority of the result.
+The author set the research direction. The author takes full responsibility for the content.
+
+\begin{thebibliography}{9}
+
+\bibitem{APV}
+V. V. Andrievskii, I. E. Pritsker and R. S. Varga,
+\emph{Simultaneous approximation and interpolation of functions
+on continua in the complex plane},
+preprint, 2000,
+\href{https://arxiv.org/abs/math/0005032}{arXiv:math/0005032}.
+
+\bibitem{BS}
+L. Bary-Soroker and T. M. Schlank,
+\emph{Sieves and the minimal ramification problem},
+preprint, 2016,
+\href{https://arxiv.org/abs/1602.03662}{arXiv:1602.03662}.
+
+\bibitem{BMNP}
+J. L. Bravo, P. Marde\v{s}i\'c, D. Novikov and J. Pontigo-Herrera,
+\emph{Infinitesimal and tangential 16-th Hilbert problem on
+zero-cycles},
+preprint, 2023,
+\href{https://arxiv.org/abs/2312.03081}{arXiv:2312.03081}.
+
+\bibitem{GM}
+L. Gavrilov and H. Movasati,
+\emph{The infinitesimal 16th Hilbert problem in dimension zero},
+preprint, 2005,
+\href{https://arxiv.org/abs/math/0507061}{arXiv:math/0507061}.
+
+\bibitem{KLS}
+K. A. Kopotun, D. Leviatan and I. A. Shevchuk,
+\emph{Exact order of pointwise estimates for polynomial
+approximation with Hermite interpolation},
+J. Approx. Theory \textbf{264} (2021), 105538,
+\href{https://doi.org/10.1016/j.jat.2021.105538}
+{doi:10.1016/j.jat.2021.105538}.
+
+\bibitem{Pak}
+F. Pakovich,
+\emph{Algebraic curves \(P(x)-Q(y)=0\) and functional equations},
+preprint, 2008,
+\href{https://arxiv.org/abs/0804.0736v2}{arXiv:0804.0736v2}.
+
+
+\bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, 2026. \url{https://github.com/yspennstate/brain-framework-public}.
+\bibitem{MathBrainRepo} Y.~Shmalo, \emph{Math research brain}, 2026. \url{https://github.com/yspennstate/math-brain-public}.
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: Shared, Auditable Memory for Multi-Agent Mathematical Research}, Zenodo, 2026. \url{https://doi.org/10.5281/zenodo.24156239}.
+\end{thebibliography}
+
+\clearpage
+\section*{Table of notation}\label{sec:notation}
+
+The section number links to the section heading. The page number
+links to the local definition or introduction of the symbol.
+
+\begingroup
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.33}
+\begin{longtable}{@{}p{.22\linewidth}>{\raggedright\arraybackslash}p{.54\linewidth}cc@{}}
+\toprule
+Symbol & Meaning & Section & Page \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\(n\) & Common upper bound on the polynomial degrees & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:nbound]{\pageref*{def:nbound}}} \\[4pt]
+\(B,D_B,\overline D_B\) & Radius and the open and closed disks centered at zero & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:disks]{\pageref*{def:disks}}} \\[4pt]
+\(\|f\|_B\) & Supremum norm on the closed disk of radius \(B\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:disks]{\pageref*{def:disks}}} \\[4pt]
+\(\log^+\) & Positive part of the logarithm, extended by zero at zero & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:poslog]{\pageref*{def:poslog}}} \\[4pt]
+\(J_i,n_i\) & Polynomial maps and their respective degrees & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:product]{\pageref*{def:product}}} \\[4pt]
+\(t\) & Common value of the polynomial maps & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:product]{\pageref*{def:product}}} \\[4pt]
+\(Z_i\) & Inverse coordinates \(Z_1,Z_2,Z_3\) on the product & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:product]{\pageref*{def:product}}} \\[4pt]
+\(X,X_B\) & Affine fiber product and its part with all coordinates bounded by \(B\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:product]{\pageref*{def:product}}} \\[4pt]
+\(X_{32}\) & Bounded part of the product with \(B=32\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:product]{\pageref*{def:product}}} \\[4pt]
+\(p\) & Hyperplane function \(3t-Z_1-Z_2-Z_3\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:product]{\pageref*{def:product}}} \\[4pt]
+\(E_i,E\) & Finite critical-value sets and their union & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:critical]{\pageref*{def:critical}}} \\[4pt]
+\(k\) & Integer parameter controlling the grid sizes and degrees & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:construction]{\pageref*{def:construction}}} \\[4pt]
+\(O_B(k)\) & Bound by a constant depending on \(B\) times \(k\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:construction]{\pageref*{def:construction}}} \\[4pt]
+\(a,b\) & Integer indices of a prescribed external triple & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:grid]{\pageref*{def:grid}}} \\[4pt]
+\(dA,|dp|^2\) & Planar area and its pullback by \(p\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:areaform]{\pageref*{def:areaform}}} \\[4pt]
+\(L,\epsilon\) & Logarithmic scale and target radius \(e^{-L}\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:weight]{\pageref*{def:weight}}} \\[4pt]
+\(u_i,Z_i'\) & Derivatives of the inverse coordinates with respect to \(t\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:inverse]{\pageref*{def:inverse}}} \\[4pt]
+\(U\) & Product of the three factors \(\sqrt{1+|u_i|^2}\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:inverse]{\pageref*{def:inverse}}} \\[4pt]
+\(C,D_L\) & Fixed constant at least six and the capped derivative weight & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:derivative]{\pageref*{def:derivative}}} \\[4pt]
+\(r_i,W_3\) & Measurable radii and the full weight with three logarithmic terms & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:fullweight]{\pageref*{def:fullweight}}} \\[4pt]
+\(I_L(W)\) & Normalized weighted area integral on \(X_{32}\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:integral]{\pageref*{def:integral}}} \\[4pt]
+\(C_1\) & Absolute constant in the lower threshold for \(L\) & \mbox{\hyperref[sec:introduction]{\ref*{sec:introduction}}} & \mbox{\hyperref[def:threshold]{\pageref*{def:threshold}}} \\[4pt]
+\(A,T\) & Positive and negative external grids & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:nodes]{\pageref*{def:nodes}}} \\[4pt]
+\(S_i,P_i\) & External nodes and prescribed roots of the respective maps & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:nodes]{\pageref*{def:nodes}}} \\[4pt]
+\(S,s\) & Selected external node set and its cardinality & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:interpolant]{\pageref*{def:interpolant}}} \\[4pt]
+\(J_*,m\) & Base polynomial and exponent in the interpolation formula & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:interpolant]{\pageref*{def:interpolant}}} \\[4pt]
+\(b,H_b\) & Selected external node and its cardinal polynomial factor & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:interpolant]{\pageref*{def:interpolant}}} \\[4pt]
+\(v,Q_b\) & Local displacement and Taylor correction of degree at most two & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:jet]{\pageref*{def:jet}}} \\[4pt]
+\(J^{(0)}\) & Initial interpolating polynomial & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:initial]{\pageref*{def:initial}}} \\[4pt]
+\(j,q\) & Increasing node index and the number \(s-1\) of other nodes & \mbox{\hyperref[sec:interpolation]{\ref*{sec:interpolation}}} & \mbox{\hyperref[def:spacing]{\pageref*{def:spacing}}} \\[4pt]
+\(F_i,V_i\) & Initial interpolant and perturbation polynomial for map \(i\) & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:pencil]{\pageref*{def:pencil}}} \\[4pt]
+\(J_{i,\lambda},\lambda_i\) & Polynomial pencil and the selected parameter for map \(i\) & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:pencil]{\pageref*{def:pencil}}} \\[4pt]
+\(M\) & Finite set of forbidden critical values & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:forbidden]{\pageref*{def:forbidden}}} \\[4pt]
+\(l\) & Number of polynomial factors in the connectedness lemma & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:factors]{\pageref*{def:factors}}} \\[4pt]
+\(G\) & Irreducible polynomial defining the auxiliary plane curve & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:curve]{\pageref*{def:curve}}} \\[4pt]
+\(A/B\) & Rational function on the auxiliary plane curve & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:quotient]{\pageref*{def:quotient}}} \\[4pt]
+\(T\) & Tangent vector field on the auxiliary plane curve & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:quotient]{\pageref*{def:quotient}}} \\[4pt]
+\(w\) & Negative of a sum of two candidate root coordinates & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:sums]{\pageref*{def:sums}}} \\[4pt]
+\(Y,x,y\) & Two-factor product and its spatial coordinates & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:pair]{\pageref*{def:pair}}} \\[4pt]
+\(H,R\) & Candidate third coordinate and rational parameter function on \(Y\) & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:pair]{\pageref*{def:pair}}} \\[4pt]
+\(C_2,d,\rho\) & Absolute constant, inverse-chart radius and square root of the target radius & \mbox{\hyperref[sec:area]{\ref*{sec:area}}} & \mbox{\hyperref[def:charts]{\pageref*{def:charts}}} \\[4pt]
+\(a,E_p\) & Quadratic coefficient and remainder of \(p\) at a matched triple & \mbox{\hyperref[sec:area]{\ref*{sec:area}}} & \mbox{\hyperref[def:remainder]{\pageref*{def:remainder}}} \\[4pt]
+\(A\) & Absolute constant in the exponential bound for second derivatives & \mbox{\hyperref[sec:area]{\ref*{sec:area}}} & \mbox{\hyperref[def:growth]{\pageref*{def:growth}}} \\[4pt]
+\(v_i\) & Derivatives \(J_i'(Z_i)\) of the polynomial maps & \mbox{\hyperref[sec:area]{\ref*{sec:area}}} & \mbox{\hyperref[def:slopes]{\pageref*{def:slopes}}} \\[4pt]
+\(w\) & Local coordinate satisfying \(p=w^2\) near a double zero & \mbox{\hyperref[sec:area]{\ref*{sec:area}}} & \mbox{\hyperref[def:square]{\pageref*{def:square}}} \\[4pt]
+\(h,k,L\) & Scaling parameter and the choices \(k=\lfloor\sqrt h\rfloor\), \(L=h/64\) & \mbox{\hyperref[sec:examples]{\ref*{sec:examples}}} & \mbox{\hyperref[def:scale]{\pageref*{def:scale}}} \\[4pt]
+\(\operatorname{ord}_P(p)\) & Order of vanishing of \(p\) at a point \(P\) & \mbox{\hyperref[sec:examples]{\ref*{sec:examples}}} & \mbox{\hyperref[def:excess]{\pageref*{def:excess}}} \\[4pt]
+\(P_j\) & Prescribed roots used before choosing the map for coordinate \(j\) & \mbox{\hyperref[sec:choice]{\ref*{sec:choice}}} & \mbox{\hyperref[def:othernode]{\pageref*{def:othernode}}} \\[4pt]
+\end{longtable}
+\endgroup
+\end{document}
